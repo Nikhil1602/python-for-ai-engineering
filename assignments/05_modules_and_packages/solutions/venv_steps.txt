@@ -1,0 +1,9 @@
+Q7 - Virtual environment steps (Windows PowerShell; macOS/Linux in brackets)
+
+mkdir venv_practice
+cd venv_practice
+python -m venv .venv                 (python3 -m venv .venv)
+.venv\Scripts\Activate.ps1           (source .venv/bin/activate)
+pip install requests
+pip freeze > requirements.txt
+deactivate

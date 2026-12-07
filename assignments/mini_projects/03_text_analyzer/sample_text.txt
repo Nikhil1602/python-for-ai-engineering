@@ -1,0 +1,10 @@
+Artificial intelligence is changing the way we live and work. From voice assistants to
+recommendation systems, AI is everywhere. Python is the most popular language for building
+AI systems because it is simple, readable and has amazing libraries.
+
+Learning Python is the first step. After that, you can learn data analysis with pandas,
+machine learning with scikit-learn and deep learning with PyTorch. It takes practice,
+but every small project makes you better. Keep learning, keep building, and enjoy the journey!
+
+Good engineers are curious. They read errors carefully, test their ideas and are not afraid
+to make mistakes. Mistakes are a great way to learn.

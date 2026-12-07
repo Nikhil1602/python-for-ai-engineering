@@ -1,0 +1,34 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets - NEVER upload these
+.env
+
+# Files created when you run the lessons and solutions
+sample_files/
+output_files/
+plots/
+*.joblib
+*.png
+students_clean.csv
+house_prices_clean.csv
+users.csv
+tasks.json
+expenses.csv
+report.json
+assignments/09_advanced_python/solutions/sample.txt
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
