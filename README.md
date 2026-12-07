@@ -61,7 +61,7 @@ python3 --version       # macOS / Linux
 
 ### 3. Get this repository
 ```bash
-git clone https://github.com/<your-username>/python-for-ai-engineering.git
+git clone https://github.com/Nikhil1602/python-for-ai-engineering.git
 cd python-for-ai-engineering
 ```
 (Or just download the folder as a ZIP.)
